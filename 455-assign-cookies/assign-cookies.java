@@ -12,6 +12,10 @@ class Solution {
             if(j<s.length){
                 count++;
                 j++;
+
+            }
+            if(j==s.length){
+                break;
             }
             
         }
