@@ -5,6 +5,9 @@ class Solution {
             if(max<i){
                 return false;
             }
+            if(max==nums.length-1|| max>nums.length-1){
+                break;
+            }
             max=Math.max(nums[i]+i,max);
         }
         return true;
